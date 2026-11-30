@@ -118,6 +118,31 @@ const organizationLd = {
   foundingDate: '2010',
 };
 
+const localBusinessLd = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  '@id': `${orgUrl}/#localbusiness`,
+  name: 'Shandong Haonuo Machinery Equipment Group Co., Ltd.',
+  alternateName: 'Haonuo Machinery',
+  url: orgUrl,
+  parentOrganization: { '@id': `${orgUrl}/#organization` },
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'No. 88, Nanyang Road, Qingzhou Economic Development Zone',
+    addressLocality: 'Qingzhou, Weifang',
+    addressRegion: 'Shandong',
+    postalCode: '262500',
+    addressCountry: 'CN',
+  },
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: 36.6853,
+    longitude: 118.4797,
+  },
+  telephone: '+86-18957149128',
+  sameAs: ['https://grainocraft.com'],
+};
+
 const websiteLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -129,7 +154,7 @@ const websiteLd = {
   inLanguage: currentLocale,
 };
 
-const rawLd = jsonLd ? [organizationLd, websiteLd, jsonLd] : [organizationLd, websiteLd];
+const rawLd = jsonLd ? [organizationLd, localBusinessLd, websiteLd, jsonLd] : [organizationLd, localBusinessLd, websiteLd];
 const mergedLd = rawLd.flat();
 ---
 
