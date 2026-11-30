@@ -181,12 +181,21 @@ const modelListLd = {
     name: m.name,
   })),
 };
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map(f => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
 ---
 
 <BaseLayout
   title="Hydraulic Oil Press Machine Manufacturer Since 2010 | Haonuo Machinery"
   description="WhatsApp +86 189 5714 9128 — Haonuo Machinery, factory-direct hydraulic oil press for coconut, sesame, peanut, shea butter, olive, palm kernel. 300-620 ton models, cold & hot pressing."
-  jsonLd={[breadcrumbLd, modelListLd]}
+  jsonLd={[breadcrumbLd, modelListLd, faqLd]}
 >
   <!-- ============ HERO CAROUSEL ============ -->
   <section class="relative h-[88vh] min-h-[600px] overflow-hidden bg-steel-950" id="hero-carousel">

@@ -146,9 +146,18 @@ const modelListLd = {
     name: m.name,
   })),
 };
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f: { q: string; a: string }) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
 ---
 
-<BaseLayout locale={currentLocale} description={t.site.description} overlayHeader jsonLd={[breadcrumbLd, modelListLd]}>
+<BaseLayout locale={currentLocale} description={t.site.description} overlayHeader jsonLd={[breadcrumbLd, modelListLd, faqLd]}>
   <!-- ============ HERO CAROUSEL ============ -->
   <section class="relative h-[88vh] min-h-[600px] overflow-hidden bg-steel-950" id="hero-carousel">
     <div class="hero-slides" id="hero-slides">
