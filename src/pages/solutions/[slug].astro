@@ -79,7 +79,21 @@ const faqLd = solution.data.faq.length > 0 ? {
   })),
 } : null;
 
+const hasHowTo = solution.data.processSteps && solution.data.processSteps.length >= 2;
+const howToLd = hasHowTo ? {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name: `${solution.data.title.en} — Process Flow`,
+  step: solution.data.processSteps.map((s: { step: string; description: string }, i: number) => ({
+    '@type': 'HowToStep',
+    position: i + 1,
+    name: s.step,
+    text: s.description,
+  })),
+} : null;
+
 const allLd = [breadcrumbLd];
+if (howToLd) allLd.push(howToLd);
 if (faqLd) allLd.push(faqLd);
 ---
 
