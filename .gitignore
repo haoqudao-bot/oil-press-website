@@ -64,7 +64,18 @@ design-assets/
 /*.md
 *.ps1
 *.bat
+/*.mjs
 bing-submission-*.txt
 check-dns.*
 deploy.*
 start-dev.*
+
+# GSC data (contains service-account.json sensitive key — NEVER commit)
+gsc-data/
+
+# Manual intermediate HTML (PDF is the final artifact)
+manual-hn325-*.html
+
+# Decap CMS admin (not actively used)
+public/admin/
+src/pages/admin.astro
