@@ -72,6 +72,10 @@ faq:
     answer: Get pricing for your production needs. We offer competitive factory-direct pricing.
   - question: Can I use the same machine for animal fat and oilseeds?
     answer: Yes. Our hydraulic oil presses can process animal fat cracklings, sesame, peanuts, sunflower seeds, coconut and many other oil-bearing materials. Clean the tabung press thoroughly when switching between animal fat and vegetable oil, especially if you serve halal or vegetarian-sensitive markets.
+  - question: What temperature should I press animal fat at?
+    answer: Press cracklings while they are still 60-80 degrees C from the rendering kettle. Cold cracklings refuse to release residual fat. For food-grade lard, press at 60-70 degrees C to keep colour light and flavour mild. For harder beef and mutton tallow, press at 70-80 degrees C for maximum recovery. Pressing below 50 degrees C will leave 10-15 percent residual fat in the cake.
+  - question: How long is a full animal fat pressing cycle?
+    answer: From loading to cake removal, about 35-45 minutes per 100 kg batch for hot-pressed tallow, and 40-55 minutes for lard. The press reaches full pressure in 2-3 minutes, oil flows for 15-25 minutes, and we recommend holding final pressure for 15-20 minutes after oil flow stops to maximise recovery. A double-barrel machine runs 16-20 batches per day.
 
 faqFr:
   - question: Quel est le rendement en graisse des parures de graisse animale ?
