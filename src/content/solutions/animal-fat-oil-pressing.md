@@ -249,6 +249,35 @@ Not all fat needs the same treatment, and understanding where your product sits 
 
 **Why this matters for machine selection:** Food-grade producers should press hot cracklings (to 70°C oil exit) and filter immediately — the Haonuo HN325 with plate-and-frame filter press handles this cleanly. Industrial producers can press at slightly lower temperature and skip the polish filter step to reduce running cost. Tell us your target grade and we size the line accordingly.
 
+## 2026 Regional Price Benchmarks — Edible Fat & Industrial Tallow
+
+Buyers price these products differently across regions, and knowing your local market helps you plan capacity and pricing. All prices are factory-exit estimates for clean pressed product, October 2026.
+
+| Product | North America | EU | Middle East | Southeast Asia | Latin America | West Africa |
+|---|---|---|---|---|---|---|
+| Food-grade pork lard | $2.10-2.70/kg | $2.30-2.90/kg | Niche | $1.60-2.00/kg | $1.80-2.40/kg | $2.50-3.20/kg |
+| Food-grade beef tallow | $2.00-2.60/kg | $2.20-2.80/kg | Niche | $1.50-1.90/kg | $1.70-2.30/kg | Niche |
+| Industrial tallow (soap) | $1.30-1.70/kg | $1.40-1.80/kg | $1.60-2.10/kg | $1.20-1.60/kg | $1.20-1.70/kg | $1.50-2.00/kg |
+| Industrial tallow (biodiesel) | $1.10-1.50/kg | $1.20-1.60/kg | Niche | $1.10-1.50/kg | $1.10-1.50/kg | Niche |
+| Chicken fat (biodiesel) | $0.90-1.40/kg | $1.00-1.50/kg | Niche | $0.70-1.10/kg | $0.80-1.20/kg | Niche |
+
+Mexico is the largest lard market in Latin America — most lard goes to tamale production and local cooking. Pakistan and the Middle East consume 40-50% of their rendered fat as soap. Contact us for current FOB pricing and export terms.
+
+## Yield by Input Material — Fat Content vs Expected Output
+
+Not all animal fat trimmings are equal. Fat content varies by species, body part, and rendering temperature. Below are field-verified figures from customer installations.
+
+| Input Material | Typical Fat Content | After Rendering Only | After Hydraulic Press | Press Cake Fat |
+|---|---|---|---|---|
+| Pork back fat | 85-90 % | 55-60 % recovery | 75-85 % recovery | 5-8 % |
+| Pork belly trimmings | 70-75 % | 45-50 % recovery | 65-75 % recovery | 5-8 % |
+| Pork cheek fat | 60-65 % | 40-45 % recovery | 55-65 % recovery | 5-8 % |
+| Beef fat trimmings (clean) | 80-85 % | 50-55 % recovery | 72-82 % recovery | 5-8 % |
+| Mutton fat | 78-83 % | 50-55 % recovery | 70-80 % recovery | 5-8 % |
+| Chicken skin fat | 65-70 % | 40-45 % recovery | 58-68 % recovery | 5-8 % |
+
+All figures assume proper rendering at 80-90 C with gentle agitation, followed by hot hydraulic pressing of cracklings at 70-80 C with 30-40 MPa system pressure. Residual cake fat consistently hits 5-8 % when pressing at full hold time.
+
 ## Equipment Sizing for Different Plant Scales
 
 Your press should match your rendering kettle output — an oversized press wastes capital, and an undersized one creates a bottleneck that forces you to tank up hot cracklings and lose quality.
