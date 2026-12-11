@@ -2,8 +2,8 @@
 title: Haonuo Machinery — Hydraulic Oil Press Extended Dataset
 domain: hydoilpress.com
 languages: [en, fr, ar, id]
-product_count: 4
-last_updated: 2026-11-16
+product_count: 8
+last_updated: 2026-12-11
 ---
 
 # Haonuo Machinery — hydoilpress.com (llms-full.txt)
@@ -24,7 +24,7 @@ without fetching every page individually.
 - **Contact**: info@hydoilpress.com, +86-18957149128 (WhatsApp/WeChat)
 - **Languages supported**: English, French, Arabic, Indonesian
 - **Warranty**: 1-year full machine, 3-month wearing parts, 48-hour technical response
-- **Certifications**: CE, ISO 9001
+- **Certifications**: CE marked (EU)
 
 ---
 
@@ -173,10 +173,71 @@ URL: https://www.hydoilpress.com/solutions/shea-butter-pressing/
 Primary models: HN365 (food-grade), HN426 (cosmetic-grade)
 Yield: 40-50% | Key markets: Nigeria, Ghana, Burkina Faso, Mali
 
+### Animal Fat Pressing (Lard & Tallow)
+URL: https://www.hydoilpress.com/solutions/animal-fat-oil-pressing/
+Primary models: HN325 (small), HN365 (commercial), Large Barrel (high-throughput)
+Yield: 70-85% total fat recovery after hydraulic pressing of hot cracklings
+vs 55-65% from rendering alone
+Temp: 60-80 C rendering, press cracklings while still hot
+Key markets: Mexico (lard), Pakistan/Middle East (tallow), Europe, Brazil
+Cake residual fat: 5-8% (excellent animal feed)
+Cycle time: 35-45 min per 100 kg batch
+
+### Pork Lard Rendering & Pressing
+URL: https://www.hydoilpress.com/solutions/pork-lard-rendering/
+Primary models: HN325 (small), HN365 (commercial)
+Yield: 70-85 kg food-grade lard per 100 kg clean pork back fat (80-90% fat content)
+vs 55-65% from rendering alone
+Press temp: 60-70 C for food-grade lard (pale colour, mild flavour)
+Rendering temp: 60-70 C with gentle agitation
+Double-barrel output: 1,400-1,700 kg lard per day
+Key markets: Mexico (tamale production), Central Europe (baking/pastry), Southeast Asia
+
+### Olive Oil Pressing
+URL: https://www.hydoilpress.com/solutions/olive-oil-pressing/
+Primary model: HN426 (cold-press for extra virgin)
+Yield: 20-30% | Key markets: Mediterranean, Middle East, California
+
+### Castor Oil Pressing
+URL: https://www.hydoilpress.com/solutions/castor-oil-pressing/
+Primary models: HN365-HN426
+Yield: 40-50% | Key markets: India, Brazil, China (industrial/pharma)
+
+### Avocado Oil Pressing
+URL: https://www.hydoilpress.com/solutions/avocado-oil-pressing/
+Primary model: HN426 (cold-press for maximum nutrient retention)
+Yield: 15-25% | Key markets: Mexico, Peru, Kenya, New Zealand
+
+### Walnut Oil Pressing
+URL: https://www.hydoilpress.com/solutions/walnut-oil-pressing/
+Primary model: HN426 (cold-press premium oil)
+Yield: 50-60% | Key markets: Middle East, California, China
+
+### Cottonseed Oil Pressing
+URL: https://www.hydoilpress.com/solutions/cottonseed-oil-pressing/
+Primary models: HN365-HN426
+Yield: 15-20% (whole), 30-38% (decorticated kernels) | Key markets: Nigeria, India, Pakistan
+
+### Flaxseed Oil Pressing
+URL: https://www.hydoilpress.com/solutions/flaxseed-oil-pressing/
+Primary model: HN426 (cold-press to preserve omega-3 ALA)
+Yield: 33-43% | Key markets: Western health food, Canada, Europe
+
+### Soybean Oil Pressing
+URL: https://www.hydoilpress.com/solutions/soybean-oil-pressing/
+Primary models: HN325-HN365
+Yield: 18-22% | Key markets: Brazil, Argentina, India, Southeast Asia
+
+### Rice Bran Oil Pressing
+URL: https://www.hydoilpress.com/solutions/rice-bran-oil-pressing/
+Primary models: HN365-HN426
+Yield: 15-22% | Key markets: India, China, Japan, Thailand
+
 ### All Oil Seed Solutions Hub
 URL: https://www.hydoilpress.com/solutions/
-20+ oil seed guides including soybean, avocado, walnut, almond, cottonseed, castor,
-rice bran, flaxseed, rapeseed/canola, olive, safflower.
+20+ oil seed guides including peanut, sesame, coconut, sunflower, mustard, palm kernel,
+shea butter, animal fat (lard/tallow), pork lard, olive, castor, avocado, walnut,
+cottonseed, flaxseed, soybean, rice bran, almond.
 
 ---
 
