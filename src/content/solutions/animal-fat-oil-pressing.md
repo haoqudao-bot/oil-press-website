@@ -92,6 +92,10 @@ faqFr:
     answer: Obtenez un prix selon vos besoins de production. Nous offrons des prix compétitifs directs d'usine.
   - question: Puis-je utiliser la même machine pour la graisse animale et les oléagineux ?
     answer: Oui. Nos presses hydrauliques à huile peuvent traiter les crétons de graisse animale, le sésame, les arachides, les graines de tournesol, la noix de coco et bien d'autres matières oléagineuses. Nettoyez soigneusement le fût lors du passage de la graisse animale à l'huile végétale, surtout si vous servez des marchés sensibles au halal ou au végétarisme.
+  - question: À quelle température dois-je presser la graisse animale ?
+    answer: "Pressez les crétons lorsqu'ils sont encore à 60-80 C de la chaudière de fonte. Des crétons froids refusent de libérer la graisse résiduelle. Pour le saindoux alimentaire, pressez à 60-70 C pour garder la couleur claire et la saveur douce. Pour le suif de boeuf et de mouton plus dur, pressez à 70-80 C pour une récupération maximale. Presser en dessous de 50 C laissera 10-15 pour cent de graisse résiduelle dans le tourteau."
+  - question: Combien de temps dure un cycle complet de pressage de graisse animale ?
+    answer: "Du chargement au retrait du tourteau, environ 35-45 minutes par lot de 100 kg pour le suif pressé à chaud, et 40-55 minutes pour le saindoux. La presse atteint la pression maximale en 2-3 minutes, la graisse coule pendant 15-25 minutes, et nous recommandons de maintenir la pression finale pendant 15-20 minutes après l'arrêt du flux pour maximiser la récupération. Une machine à double baril réalise 16-20 lots par jour."
 
 faqAr:
   - question: ما هو عائد الدهن من قصاصات الدهون الحيوانية؟
@@ -108,6 +112,10 @@ faqAr:
     answer: احصلوا على تسعيرة حسب احتياجات إنتاجكم. نقدم أسعاراً تنافسية مباشرة من المصنع.
   - question: هل يمكنني استخدام نفس الآلة للدهون الحيوانية والبذور الزيتية؟
     answer: نعم. مضغوطاتنا الهيدروليكية يمكنها معالجة بقايا الدهون الحيوانية والسمسم والفول السوداني وبذور عباد الشمس وجوز الهند وغيرها كثير من المواد الزيتية. نظفوا أسطوانة العصر جيداً عند التبديل بين الدهون الحيوانية والزيوت النباتية، خاصة إذا كنتم تخدمون أسواقاً حساسة للحلال أو النباتيين.
+  - question: على أي درجة حرارة يجب أن أعصر الدهن الحيواني؟
+    answer: "اعصر البقايا وهي لا تزال على 60-80 درجة مئوية من قدر الإذابة. البقايا الباردة ترفض إطلاق الدهن المتبقي. للشحم الغذائي، اعصر على 60-70 درجة مئوية للحفاظ على اللون الفاتح والنكهة الخفيفة. للشحم البقري والضأن الأصلب، اعصر على 70-80 درجة مئوية لاستخلاص أقصى قدر. العصر أقل من 50 درجة مئوية سيترك 10-15 في المائة دهن متبقي في الكسب."
+  - question: كم يستغرق دورة عصر دهن حيواني كاملة؟
+    answer: "من التحميل إلى إزالة الكسب، حوالي 35-45 دقيقة لكل دفعة 100 كجم للشحم المعصور ساخناً، و40-55 دقيقة للشحم الخنزير. يصل المضغوط إلى الضغط الكامل في 2-3 دقائق، يتدفق الدهن لمدة 15-25 دقيقة، ونوصي بالحفاظ على الضغط النهائي لمدة 15-20 دقيقة بعد توقف التدفق لاستخلاص أقصى قدر. الماكينة ذات الأسطوانة المزدوجة تعمل 16-20 دفعة يومياً."
 
 faqId:
   - question: Berapa hasil lemak dari potongan lemak hewani?
@@ -124,6 +132,10 @@ faqId:
     answer: Hubungi kami untuk harga sesuai kebutuhan produksi Anda. Kami menawarkan harga langsung pabrik yang kompetitif.
   - question: Bisakah saya menggunakan mesin yang sama untuk lemak hewani dan biji minyak?
     answer: Ya. Press hidrolik kami dapat memproses ampas lemak hewani, wijen, kacang tanah, biji bunga matahari, kelapa, dan banyak bahan pembawa minyak lainnya. Bersihkan tabung secara menyeluruh saat beralih antara lemak hewani dan minyak nabati, terutama jika Anda melayani pasar yang sensitif terhadap halal atau vegetarian.
+  - question: Pada suhu berapa saya harus mempress lemak hewani?
+    answer: "Tekan ampas saat masih pada 60-80 derajat C dari ketel rendering. Ampas dingin menolak melepaskan lemak sisa. Untuk lemak babi makanan, tekan pada 60-70 derajat C untuk menjaga warna pucat dan rasa ringan. Untuk lemak sapi dan domba yang lebih keras, tekan pada 70-80 derajat C untuk pemulihan maksimal. Menekan di bawah 50 derajat C akan meninggalkan 10-15 persen lemak sisa dalam ampas."
+  - question: Berapa lama siklus penekanan lemak hewani penuh?
+    answer: "Dari memuat ampas hingga mengangkat ampas yang ditekan, sekitar 35-45 menit per batch 100 kg untuk lemak sapi yang ditekan panas, dan 40-55 menit untuk lemak babi. Press mencapai tekanan penuh dalam 2-3 menit, lemak mengalir selama 15-25 menit, dan kami merekomendasikan menahan tekanan akhir selama 15-20 menit setelah aliran berhenti untuk memaksimalkan pemulihan. Mesin barel ganda menjalankan 16-20 batch per hari."
 
 seoKeywords:
   - animal fat oil press machine
