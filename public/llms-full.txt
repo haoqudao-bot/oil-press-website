@@ -13,10 +13,10 @@ without fetching every page individually.
 
 ## Company Quick Facts
 
-- **Full name**: Shandong Haonuo Machinery Equipment Group Co., Ltd.
+- **Full name**: Shandong Haonuo Machinery Equipment Group Co., Ltd. (山东浩诺机械设备集团有限公司)
 - **Brand**: Haonuo Machinery
 - **Founded**: 2010
-- **Location**: Qingzhou, Weifang, Shandong Province, China
+- **Location**: No.9999 Yineng Street, Economic Development Zone, Qingzhou City, Shandong, China
 - **Factory**: 8,000 m2 workshop, 200+ workers, own CNC machining center
 - **Exported to**: 40+ countries (Nigeria, Kenya, India, Indonesia, Egypt, Pakistan, South Africa, Philippines, UAE, UK, USA)
 - **Production capacity**: 300-620 ton hydraulic presses + seed processing equipment

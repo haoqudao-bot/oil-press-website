@@ -76,6 +76,9 @@ gsc-data/
 # Manual intermediate HTML (PDF is the final artifact)
 manual-hn325-*.html
 
+# PDF generation scripts (business card, PI, catalog — contain cost/bank info)
+scripts/gen-*.mjs
+
 # Decap CMS admin (not actively used)
 public/admin/
 src/pages/admin.astro
