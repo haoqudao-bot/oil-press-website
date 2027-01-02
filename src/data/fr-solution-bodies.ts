@@ -1124,4 +1124,69 @@ La fonte à basse température combinée au pressage hydraulique protège égale
 - Expédié **FOB Qingdao** ; nous organisons le fret maritime vers **Karachi, Alexandrie, Veracruz, Gdansk ou Barcelone** avec documents d'exportation complets
 - Pièces d'usure (joints, toiles filtrantes) livrées avec la machine, plus un support de pièces de rechange d'un an
 - Démonstration de pressage en direct par appel vidéo avec vos propres parures de graisse avant de commander`,
+
+  'jatropha-oil-pressing': `**Réponse Rapide**
+
+Oui — la presse hydraulique Haonuo est conçue pour le jatropha. À partir d'amandes séchées, comptez sur **49-53 % de teneur en huile** (plage de recherche 49,8-53,8 %), et une pâte bien préparée sous une pression soutenue de **40-60 MPa** donne **45-52 % d'extraction** avec **moins de 6 % de graisse résiduelle**. La presse commerciale HN365 traite **1 000-2 000 kg d'amandes sèches par jour** ; le modèle lourd HN500 atteint **2 000-4 000 kg/jour**. Pressez à froid sous **40°C** pour la qualité, ou torréfiez les amandes à **100-120°C** pour augmenter le rendement de **4-6 %**. Rappelez-vous : l'huile de jatropha toxique contient **3,4-4,2 mg/g d'esters de phorbol** — elle est destinée au biodiesel et au biopesticide, jamais à l'alimentation.
+
+## Aperçu de la Presse à Huile de Jatropha
+
+Le Jatropha curcas est un arbuste résistant à la sécheresse qui pousse sur des terres marginales au Nigeria, au Mali, au Burkina Faso et en Amérique latine, où il produit des graines riches en huile sans concurrencer les cultures vivrières. Pour les agriculteurs et les producteurs de biodiesel, une **machine de pressage d'huile de jatropha** fiable est l'étape goulot d'étranglement : les petites presses à vis n'extraient que 20-30 % de l'huile, tandis que notre presse hydraulique à pression soutenue pousse l'extraction à 45-52 %.
+
+La solution Haonuo repose sur un fût de pressage qui maintient la pâte d'amandes sous une pression constante de 40-60 MPa pendant tout le cycle. Ce niveau de pression importe car les amandes de jatropha sont denses et dures — les presses sous-puissantes laissent plus de 10 % de l'huile prisonnière dans le tourteau. Nos modèles lourds sont spécifiquement dimensionnés pour cette matière première.
+
+## Rendements Attendus en Huile de Jatropha
+
+| Matière Première | Teneur en Huile | Rendement de Pressage Attendu | Graisse Résiduelle dans le Tourteau |
+|---|---|---|---|
+| Graines de Jatropha Entières (en coque) | 30-35 % | 25-30 % | ≤ 8 % |
+| Amandes Séchées (décortiquées) | 49-53 % | 45-52 % | ≤ 6 % |
+| Pâte d'Amandes Torréfiée (100-120°C) | 49-53 % | 48-55 % | ≤ 5 % |
+
+**Facteurs clés affectant le rendement :**
+- **Décorticage** — presser les graines entières avec la coque gaspille la capacité ; les amandes décortiquées donnent jusqu'à 20 % d'huile en plus par batch
+- **Humidité** — les amandes sèches à 8-10 % d'humidité pressent le mieux ; les amandes humides produisent une huile trouble et une extraction plus faible
+- **Torréfaction** — torréfier à 100-120°C pendant 15-20 minutes décompose les parois cellulaires et augmente le rendement de 4-6 %
+- **Pression** — le jatropha exige 40-60 MPa soutenus ; les presses sous-puissantes laissent l'huile dans le tourteau
+
+## Biodiesel vs Biopesticide : Où va l'Huile
+
+| Utilisation Finale | Qualité d'Huile Requise | Transformation Après Pressage |
+|---|---|---|
+| Biodiesel (B100) | Huile brute, AGL < 1 % | Transestérification avec méthanol + catalyseur |
+| Biopesticide | Huile brute (esters de phorbol intacts) | Dilution et formulation de pulvérisation |
+| Éclairage / Lubrifiant | Huile brute filtrée | Filtration simple uniquement |
+
+## Pourquoi Choisir Notre Presse à Jatropha
+
+- **Pression soutenue de 40-60 MPa** — extrait 45-52 % des amandes denses de jatropha, bien au-dessus des petites presses à vis (20-30 %)
+- **Conçue pour les fermes sur terres marginales** — construction robuste pour sites poussiéreux et isolés, maintenance simple
+- **Rebobinages 400-415V/50Hz gratuits** — moteurs adaptés aux réseaux nigérians ouest-africains sans coût supplémentaire
+- **Prix directs d'usine** — achetez directement au fabricant, sans majoration de société de négoce
+- **Ligne complète disponible** — décortiqueuse, broyeur de graines, presse à fût et presse filtrante pneumatique en une seule ligne intégrée
+
+## Que Valent 100 kg d'Amandes de Jatropha Sèches
+
+| Production | Quantité | Valeur indicative (USD) |
+|---|---|---|
+| Huile brute de jatropha (48 L) | 45-52 kg | 27-78 $ (à 0,6-1,5 $/L) |
+| Tourteau de pressage (engrais/biogaz) | 48-55 kg | 5-16 $ |
+| **Total par 100 kg** | | **32-94 $** |
+
+À 1 000-2 000 kg/jour, une ligne HN365 transforme les amandes de jatropha en environ **320-1 880 $ de produit par jour**. Les prix de l'huile brute de jatropha varient fortement avec le marché local du biodiesel — confirmez les tarifs actuels, puis communiquez-nous le coût de vos amandes et le prix de votre huile et nous calculerons votre marge journalière exacte.
+
+## Conçu pour le Commerce Ouest-Africain du Jatropha
+
+- Moteurs rebobinés en **400-415V/50Hz, triphasé** — la norme pour le Nigeria et l'Afrique de l'Ouest, personnalisés sans coût supplémentaire
+- Expédié **FOB Qingdao** ; nous organisons le fret maritime vers **Lagos (Apapa) ou Port Harcourt** avec documents d'exportation complets
+- Pièces d'usure (joints, toiles filtrantes) livrées avec la machine, plus un support de pièces de rechange d'un an
+- Démonstration de pressage en direct par appel vidéo avec vos propres amandes de jatropha avant de commander
+
+## Lectures Associées
+
+- [Comment maximiser le rendement en huile](/fr/resources/how-to-maximize-oil-yield/) — étapes de préparation qui améliorent l'extraction pour toute oléagineuse
+- [Presse hydraulique vs autres types](/fr/resources/hydraulic-oil-press-vs-other-types/) — pourquoi la pression soutenue bat les petites presses à vis pour les noix denses
+- [Guide d'achat d'une presse hydraulique](/fr/resources/hydraulic-oil-press-buying-guide/) — comment dimensionner une ligne de presse par tonnage quotidien
+- [Pressage à froid vs à chaud](/fr/resources/cold-press-vs-hot-press-oil/) — compromis qualité vs rendement pour le jatropha
+- [Démarrer une petite huilerie](/fr/resources/starting-small-oil-mill-guide/) — bâtir une exploitation rentable d'huile de jatropha`,
 };

@@ -1043,4 +1043,69 @@ Pada 800-1.200 kg/hari, satu HN325 mengubah potongan lemak menjadi sekitar **$44
 - Dikirim **FOB Qingdao**; kami mengatur pengiriman laut ke **Karachi, Alexandria, Veracruz, Gdansk, atau Barcelona** dengan dokumen ekspor lengkap
 - Suku cadang aus (seal, kain filter) dikirim bersama mesin, didukung dukungan suku cadang 1 tahun
 - Demo penekanan langsung via panggilan video dengan potongan lemak Anda sendiri sebelum memesan`,
+
+  'jatropha-oil-pressing': `**Jawaban Singkat**
+
+Ya — press hidrolik Haonuo dibangun untuk jarak. Dari inti kering, harapkan **49-53% kandungan minyak** (rentang penelitian 49,8-53,8%), dan pasta yang disiapkan dengan baik di bawah tekanan berkelanjutan **40-60 MPa** menghasilkan **45-52% ekstraksi** dengan **sisa lemak di bawah 6%**. Press komersial HN365 menangani **1.000-2.000 kg inti kering per hari**; model tugas berat HN500 mencapai **2.000-4.000 kg/hari**. Pres dingin di bawah **40°C** untuk kualitas, atau sangrai inti pada **100-120°C** untuk menaikkan hasil **4-6%**. Ingat: minyak jarak beracun mengandung **3,4-4,2 mg/g ester forbol** — ini untuk biodiesel dan biopestisida, bukan untuk makanan.
+
+## Gambaran Mesin Pres Minyak Jarak
+
+Jatropha curcas adalah semak tahan kekeringan yang tumbuh di lahan marginal di Nigeria, Mali, Burkina Faso, dan Amerika Latin, menghasilkan biji kaya minyak tanpa bersaing dengan tanaman pangan. Bagi petani dan produsen biodiesel, **mesin press minyak jarak** yang andal adalah langkah paling menentukan: press ulir kecil hanya mengekstraksi 20-30% minyak, sedangkan press hidrolik tekanan berkelanjutan kami mendorong ekstraksi hingga 45-52%.
+
+Solusi Haonuo berpusat pada tabung press yang menahan pasta inti di bawah tekanan konstan 40-60 MPa selama siklus penuh. Tingkat tekanan ini penting karena inti jarak padat dan keras — press yang kurang bertenaga membiarkan lebih dari 10% minyak terperangkap dalam ampas. Model tugas berat kami dirancang khusus untuk bahan baku ini.
+
+## Harapan Hasil Minyak Jarak
+
+| Bahan Baku | Kandungan Minyak | Hasil Pres yang Diharapkan | Sisa Lemak dalam Ampas |
+|---|---|---|---|
+| Biji Jarak Utuh (bercangkang) | 30-35% | 25-30% | ≤ 8% |
+| Inti Kering (sudah dikupas) | 49-53% | 45-52% | ≤ 6% |
+| Pasta Inti Sangrai (100-120°C) | 49-53% | 48-55% | ≤ 5% |
+
+**Faktor utama yang memengaruhi hasil:**
+- **Pengupasan** — mengepres biji utuh bercangkang membuang kapasitas; inti terkupas memberikan minyak hingga 20% lebih per batch
+- **Kelembapan** — inti kering pada kelembapan 8-10% paling baik dipres; inti lembap menghasilkan minyak keruh dan ekstraksi lebih rendah
+- **Penyangraian** — menyangrai pada 100-120°C selama 15-20 menit memecah dinding sel dan menaikkan hasil 4-6%
+- **Tekanan** — jarak membutuhkan tekanan berkelanjutan 40-60 MPa; press kurang bertenaga meninggalkan minyak di ampas
+
+## Biodiesel vs Biopestisida: Ke Mana Minyak Pergi
+
+| Penggunaan Akhir | Kualitas Minyak yang Diperlukan | Pengolahan Setelah Pengepresan |
+|---|---|---|
+| Biodiesel (B100) | Minyak kasar, FFA < 1% | Transesterifikasi dengan metanol + katalis |
+| Biopestisida | Minyak kasar (ester forbol utuh) | Pengenceran dan formulasi semprot |
+| Penerangan / Pelumas | Minyak kasar tersaring | Hanya filtrasi sederhana |
+
+## Mengapa Memilih Press Jarak Kami
+
+- **Tekanan berkelanjutan 40-60 MPa** — mengekstraksi 45-52% dari inti jarak padat, jauh di atas press ulir kecil (20-30%)
+- **Dibangun untuk peternakan lahan marginal** — konstruksi kokoh untuk lokasi berdebu dan terpencil, perawatan sederhana
+- **Penggulungan ulang 400-415V/50Hz gratis** — motor disesuaikan dengan jaringan Nigeria dan Afrika Barat tanpa biaya tambahan
+- **Harga pabrik langsung** — beli langsung dari pabrikan, tanpa markah perusahaan dagang
+- **Lini lengkap tersedia** — mesin pemecah cangkang, penghancur biji, press tabung, dan filter press pneumatik dalam satu lini terintegrasi
+
+## Nilai 100 kg Inti Jarak Kering
+
+| Output | Jumlah | Nilai indikatif (USD) |
+|---|---|---|
+| Minyak jarak kasar (48 L) | 45-52 kg | $27-78 (@ $0,6-1,5/L) |
+| Ampas press (pupuk/biogas) | 48-55 kg | $5-16 |
+| **Total per 100 kg** | | **$32-94** |
+
+Pada 1.000-2.000 kg/hari, satu lini HN365 mengubah inti jarak menjadi sekitar **$320-1.880 produk per hari**. Harga minyak jarak kasar berfluktuasi kuat mengikuti pasar biodiesel lokal — konfirmasi tarif saat ini, lalu beri tahu kami biaya inti dan harga minyak Anda dan kami akan menghitung margin harian Anda secara tepat.
+
+## Dibangun untuk Perdagangan Jarak Afrika Barat
+
+- Motor digulung ulang ke **400-415V/50Hz, tiga fase** — standar untuk Nigeria dan Afrika Barat, disesuaikan tanpa biaya tambahan
+- Dikirim **FOB Qingdao**; kami mengatur pengiriman laut ke **Lagos (Apapa) atau Port Harcourt** dengan dokumen ekspor lengkap
+- Suku cadang aus (seal, kain filter) dikirim bersama mesin, didukung dukungan suku cadang 1 tahun
+- Demo pengepresan langsung via panggilan video dengan inti jarak Anda sendiri sebelum memesan
+
+## Bacaan Terkait
+
+- [Cara memaksimalkan hasil minyak](/id/resources/how-to-maximize-oil-yield/) — langkah persiapan yang meningkatkan ekstraksi untuk biji minyak apa pun
+- [Press hidrolik vs tipe lain](/id/resources/hydraulic-oil-press-vs-other-types/) — mengapa tekanan berkelanjutan mengalahkan press ulir kecil untuk kacang padat
+- [Panduan membeli press hidrolik](/id/resources/hydraulic-oil-press-buying-guide/) — cara menentukan ukuran lini press berdasarkan tonase harian
+- [Cold press vs hot press](/id/resources/cold-press-vs-hot-press-oil/) — kompromi kualitas vs hasil untuk jarak
+- [Memulai pabrik minyak kecil](/id/resources/starting-small-oil-mill-guide/) — membangun operasi minyak jarak yang menguntungkan`,
 };
